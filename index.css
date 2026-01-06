@@ -1,0 +1,57 @@
+﻿
+
+/* small helpful default resets / custom styles (optional) */
+#root {
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* renamed custom container to avoid colliding with Tailwind */
+.app-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 75%;
+}
+
+/* keep other custom styles (icons, animations, etc) below */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+.card {
+  padding: 2em;
+}
+.read-the-docs {
+  color: #888;
+}
+
+/* keep your li / ul / h3 adjustments if needed but avoid forcing color/background globally */
+li {
+  list-style: none;
+}
+ul {
+  padding: 1rem;
+}
